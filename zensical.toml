@@ -1,0 +1,82 @@
+[project]
+site_name = "Strivara"
+site_url = "https://aicon.github.io/strivara-docs/"
+site_description = "Manual for Strivara Server, a self-hosted fitness and health tracking service."
+site_author = "aicon"
+repo_name = "aicon/strivara-docs"
+repo_url = "https://github.com/aicon/strivara-docs"
+copyright = "Copyright &copy; 2026 aicon"
+edit_uri = "edit/main/docs/"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Start" = "index.md" },
+  { "Install" = "install.md" },
+  { "Activities" = "activities.md" },
+  { "Health" = "health.md" },
+  { "Imports" = "imports.md" },
+  { "Runtime" = "runtime.md" },
+  { "Accounts" = "accounts.md" },
+  { "Looking after it" = "care.md" },
+]
+
+exclude_docs = """
+screenshots/**
+"""
+
+[project.theme]
+variant = "modern"
+language = "en"
+logo = "assets/logo.png"
+favicon = "assets/favicon.png"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+primary = "teal"
+accent = "teal"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+primary = "teal"
+accent = "teal"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/aicon/strivara-docs"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.toc]
+permalink = true
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+
+[project.markdown_extensions.pymdownx.superfences]
