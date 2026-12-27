@@ -20,6 +20,10 @@ There is also an importer for a full Strava account export archive: activities, 
 
 When linked, Garmin Connect sync brings activities, gear, and the health metrics Garmin exposes to that link (for example steps, sleep, and weight or body composition when available).
 
+## Google Health & Health Connect
+
+Strivara supports both **Google Health Cloud Sync** (automatic server-side sync for workouts, GPS routes, steps, sleep, RHR, HRV, SpO2, respiration, skin temperature, and weight/body composition) and two-way workout sync with **Android Health Connect** in Strivara Mobile. See [Google Health & Health Connect](google-health.md) for the step-by-step setup guide.
+
 ## Deduplication
 
 Matching activities across sources are detected with source ids, file content, and activity metadata. Concurrent imports of the same work should not create two live rows for one outing. A repeated full-account restore also protects against duplicates.

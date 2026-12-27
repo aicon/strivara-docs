@@ -15,6 +15,7 @@ nav = [
   { "Activities" = "activities.md" },
   { "Health" = "health.md" },
   { "Imports" = "imports.md" },
+  { "Google Health" = "google-health.md" },
   { "Runtime" = "runtime.md" },
   { "Accounts" = "accounts.md" },
   { "Looking after it" = "care.md" },

@@ -10,15 +10,15 @@ You can log a reading in the UI. External tools can create, update, or delete re
 
 ## Steps
 
-Daily steps combine manual entries, Garmin sync totals when present, and steps taken from eligible foot activities (walking, running, and similar). A day already covered by a manual or Garmin total is not doubled from activities. Deleting the activity removes that contribution.
+Daily steps combine manual entries, Garmin or Google Health sync totals when present, and steps taken from eligible foot activities (walking, running, and similar). A day already covered by a manual, Garmin, or Google Health total is not doubled from activities. Deleting the activity removes that contribution.
 
 ## Sleep and recovery
 
-Sleep duration and related fields come from import sources when available. Resting heart rate derived from sleep and an HRV status label are shown as sleep-linked values. There is no separate HRV measurement screen.
+Sleep duration, sleep stages, resting heart rate, HRV, SpO2, respiration rate, and skin temperature can come from import sources such as Garmin or Google Health when available. See [Google Health & Health Connect](google-health.md) for setup details.
 
 ## Weight and body composition
 
-Weight can be entered manually or imported. Body fat percentage and muscle mass appear when the source provides them.
+Weight can be entered manually or imported from Garmin or Google Health. Body fat percentage, BMI, and muscle mass appear when the source provides them.
 
 ## Other logs
 

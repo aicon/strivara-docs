@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="900" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Top Console Bar -->
+  <rect x="0" y="0" width="900" height="54" rx="12" fill="#ffffff"/>
+  <rect x="0" y="42" width="900" height="12" fill="#ffffff"/>
+  <line x1="0" y1="54" x2="900" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="24" y="33" font-size="17" font-weight="700" fill="#1e293b">Google Cloud</text>
+
+  <!-- Project Selector Dropdown -->
+  <rect x="155" y="12" width="215" height="30" rx="6" fill="#f1f5f9" stroke="#dc2626" stroke-width="2"/>
+  <text x="170" y="32" font-size="13" font-weight="600" fill="#0f172a">Strivara Health Sync</text>
+  <text x="350" y="32" font-size="12" fill="#475569">▼</text>
+  <circle cx="378" cy="14" r="11" fill="#dc2626"/>
+  <text x="378" y="18" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+
+  <!-- Search bar mockup -->
+  <rect x="420" y="12" width="320" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="436" y="31" font-size="12" fill="#64748b">Search resources, docs, products...</text>
+
+  <!-- New Project Modal Card -->
+  <rect x="155" y="78" width="590" height="350" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="155" y="78" width="590" height="52" rx="10" fill="#f8fafc"/>
+  <line x1="155" y1="130" x2="745" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="182" y="110" font-size="17" font-weight="700" fill="#0f172a">New Project</text>
+
+  <!-- Top-right "NEW PROJECT" callout -->
+  <rect x="595" y="90" width="128" height="28" rx="5" fill="#eff6ff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="659" y="109" font-size="12" font-weight="600" fill="#1d4ed8" text-anchor="middle">+ NEW PROJECT</text>
+
+  <!-- Project Name Input -->
+  <text x="182" y="166" font-size="13" font-weight="600" fill="#334155">Project name *</text>
+  <rect x="182" y="176" width="440" height="40" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="196" y="201" font-size="14" font-weight="600" fill="#0f172a">Strivara Health Sync</text>
+  <circle cx="634" cy="180" r="11" fill="#dc2626"/>
+  <text x="634" y="184" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+
+  <text x="182" y="236" font-size="12" fill="#64748b">Project ID: strivara-health-sync-xxxxx (generated automatically)</text>
+
+  <!-- Organization -->
+  <text x="182" y="274" font-size="13" font-weight="600" fill="#334155">Location</text>
+  <rect x="182" y="284" width="440" height="38" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="196" y="308" font-size="13" fill="#475569">No organization</text>
+
+  <!-- Create Button -->
+  <rect x="182" y="356" width="110" height="38" rx="6" fill="#1a73e8" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="237" y="380" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">CREATE</text>
+  <circle cx="304" cy="360" r="11" fill="#dc2626"/>
+  <text x="304" y="364" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+
+  <text x="332" y="380" font-size="13" fill="#64748b">Cancel</text>
+</svg>

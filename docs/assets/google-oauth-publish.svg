@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="900" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Left Sidebar: Google Auth platform -->
+  <rect x="0" y="0" width="220" height="460" rx="12" fill="#ffffff"/>
+  <rect x="208" y="0" width="12" height="460" fill="#ffffff"/>
+  <line x1="220" y1="0" x2="220" y2="460" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="22" y="36" font-size="15" font-weight="700" fill="#0f172a">Google Auth platform</text>
+  <line x1="0" y1="54" x2="220" y2="54" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="26" y="88" font-size="13" fill="#475569">Overview</text>
+  <text x="26" y="122" font-size="13" fill="#475569">Branding</text>
+  <rect x="10" y="138" width="200" height="34" rx="6" fill="#eff6ff"/>
+  <text x="26" y="160" font-size="13" font-weight="700" fill="#1d4ed8">Audience</text>
+  <text x="26" y="196" font-size="13" fill="#475569">Clients</text>
+  <text x="26" y="230" font-size="13" fill="#475569">Data Access</text>
+
+  <!-- Main Content -->
+  <text x="252" y="42" font-size="20" font-weight="700" fill="#0f172a">Audience</text>
+  <text x="252" y="66" font-size="13" fill="#64748b">OAuth user type and publishing status</text>
+
+  <!-- Publishing Status Card -->
+  <rect x="252" y="88" width="616" height="190" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="276" y="120" font-size="15" font-weight="700" fill="#0f172a">Publishing status</text>
+
+  <!-- Before / Testing -->
+  <rect x="276" y="140" width="120" height="28" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="336" y="159" font-size="12" font-weight="700" fill="#92400e" text-anchor="middle">Testing</text>
+  <text x="412" y="159" font-size="13" fill="#64748b">Expires every 7 days</text>
+
+  <!-- Publish App Button -->
+  <rect x="276" y="186" width="136" height="38" rx="6" fill="#1a73e8" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="344" y="210" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Publish App</text>
+  <circle cx="424" cy="190" r="11" fill="#dc2626"/>
+  <text x="424" y="194" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+
+  <!-- Arrow to In production -->
+  <line x1="448" y1="205" x2="508" y2="205" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="508,199 520,205 508,211" fill="#dc2626"/>
+
+  <!-- After / In production -->
+  <rect x="530" y="186" width="144" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="602" y="210" font-size="14" font-weight="700" fill="#166534" text-anchor="middle">In production</text>
+  <circle cx="686" cy="190" r="11" fill="#dc2626"/>
+  <text x="686" y="194" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+
+  <text x="276" y="256" font-size="12" fill="#166534" font-weight="600">✓ Permanent connection (&lt; 100 users, no Google app review required)</text>
+
+  <!-- User Type Card -->
+  <rect x="252" y="298" width="616" height="128" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="276" y="330" font-size="15" font-weight="700" fill="#0f172a">User type</text>
+  <rect x="276" y="346" width="96" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="324" y="365" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">External</text>
+  <text x="388" y="365" font-size="13" fill="#475569">Available to any Google account (choose this for self-hosted Strivara)</text>
+  <text x="276" y="402" font-size="12" fill="#64748b">Branding URLs: Homepage = https://&lt;your-domain&gt;   |   Privacy = https://&lt;your-domain&gt;/privacy</text>
+</svg>

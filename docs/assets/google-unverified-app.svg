@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="900" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Left Card: Unverified App Screen -->
+  <rect x="28" y="28" width="430" height="404" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Warning Triangle -->
+  <polygon points="68,60 50,92 86,92" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="68" y="87" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">!</text>
+
+  <text x="50" y="126" font-size="18" font-weight="700" fill="#0f172a">Google hasn't verified this app</text>
+  <text x="50" y="152" font-size="12.5" fill="#475569">Normal for your private self-hosted Strivara server.</text>
+
+  <!-- Advanced link -->
+  <rect x="50" y="182" width="94" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="97" y="202" font-size="13" font-weight="700" fill="#1a73e8" text-anchor="middle">Advanced</text>
+  <circle cx="156" cy="186" r="11" fill="#dc2626"/>
+  <text x="156" y="190" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+
+  <!-- Expanded Unsafe link -->
+  <rect x="50" y="232" width="386" height="84" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="66" y="256" font-size="12" fill="#475569">Only continue if you trust the developer (yourself):</text>
+  <rect x="66" y="268" width="290" height="32" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="78" y="289" font-size="12.5" font-weight="700" fill="#1a73e8" text-decoration="underline">Go to your-strivara-domain (unsafe)</text>
+  <circle cx="368" cy="272" r="11" fill="#dc2626"/>
+  <text x="368" y="276" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+
+  <rect x="272" y="366" width="164" height="38" rx="6" fill="#1a73e8"/>
+  <text x="354" y="390" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Back to safety</text>
+
+  <!-- Arrow between cards -->
+  <line x1="466" y1="230" x2="496" y2="230" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="496,224 508,230 496,236" fill="#dc2626"/>
+
+  <!-- Right Card: Grant Permissions -->
+  <rect x="514" y="28" width="358" height="404" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="538" y="66" font-size="16" font-weight="700" fill="#0f172a">Strivara wants access to:</text>
+
+  <rect x="538" y="90" width="310" height="226" rx="8" fill="#f8fafc" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="842" cy="96" r="11" fill="#dc2626"/>
+  <text x="842" y="100" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+
+  <!-- 4 Checkboxes -->
+  <rect x="556" y="114" width="18" height="18" rx="3" fill="#1a73e8"/>
+  <text x="561" y="128" font-size="12" font-weight="700" fill="#ffffff">✓</text>
+  <text x="586" y="128" font-size="13" fill="#0f172a">Select all (4 permissions)</text>
+
+  <line x1="556" y1="146" x2="830" y2="146" stroke="#e2e8f0" stroke-width="1"/>
+
+  <rect x="556" y="162" width="16" height="16" rx="3" fill="#1a73e8"/>
+  <text x="560" y="175" font-size="11" font-weight="700" fill="#ffffff">✓</text>
+  <text x="584" y="175" font-size="12.5" fill="#334155">Activity &amp; fitness</text>
+
+  <rect x="556" y="196" width="16" height="16" rx="3" fill="#1a73e8"/>
+  <text x="560" y="209" font-size="11" font-weight="700" fill="#ffffff">✓</text>
+  <text x="584" y="209" font-size="12.5" fill="#334155">Location &amp; workout routes</text>
+
+  <rect x="556" y="230" width="16" height="16" rx="3" fill="#1a73e8"/>
+  <text x="560" y="243" font-size="11" font-weight="700" fill="#ffffff">✓</text>
+  <text x="584" y="243" font-size="12.5" fill="#334155">Sleep</text>
+
+  <rect x="556" y="264" width="16" height="16" rx="3" fill="#1a73e8"/>
+  <text x="560" y="277" font-size="11" font-weight="700" fill="#ffffff">✓</text>
+  <text x="584" y="277" font-size="12.5" fill="#334155">Health metrics &amp; measurements</text>
+
+  <!-- Continue button -->
+  <rect x="728" y="366" width="120" height="38" rx="6" fill="#1a73e8"/>
+  <text x="788" y="390" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Continue</text>
+  <text x="678" y="390" font-size="13" fill="#64748b">Cancel</text>
+</svg>

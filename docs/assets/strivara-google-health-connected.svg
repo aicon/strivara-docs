@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="900" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Strivara Settings Header -->
+  <rect x="24" y="20" width="852" height="44" rx="8" fill="#0f766e"/>
+  <text x="44" y="48" font-size="16" font-weight="700" fill="#ffffff">Strivara — Settings → Integrations</text>
+
+  <!-- Google Health Integration Card -->
+  <rect x="24" y="82" width="852" height="252" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="48" y="122" font-size="19" font-weight="700" fill="#0f172a">Google Health</text>
+  <text x="48" y="146" font-size="13" fill="#64748b">Cloud sync for workouts, GPS routes, steps, sleep, RHR, HRV, SpO2, respiration &amp; weight</text>
+
+  <!-- Connected Badge -->
+  <rect x="716" y="100" width="124" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="778" y="121" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">● Connected</text>
+  <circle cx="848" cy="102" r="11" fill="#dc2626"/>
+  <text x="848" y="106" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+
+  <line x1="48" y1="168" x2="852" y2="168" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Scopes Row -->
+  <text x="48" y="200" font-size="13" font-weight="700" fill="#334155">Granted scopes (4 / 4):</text>
+  <rect x="216" y="182" width="94" height="26" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+  <text x="263" y="200" font-size="12" font-weight="600" fill="#166534" text-anchor="middle">✓ Activity</text>
+
+  <rect x="320" y="182" width="94" height="26" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+  <text x="367" y="200" font-size="12" font-weight="600" fill="#166534" text-anchor="middle">✓ Location</text>
+
+  <rect x="424" y="182" width="84" height="26" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+  <text x="466" y="200" font-size="12" font-weight="600" fill="#166534" text-anchor="middle">✓ Sleep</text>
+
+  <rect x="518" y="182" width="134" height="26" rx="5" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+  <text x="585" y="200" font-size="12" font-weight="600" fill="#166534" text-anchor="middle">✓ Health Metrics</text>
+  <circle cx="664" cy="186" r="11" fill="#dc2626"/>
+  <text x="664" y="190" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+
+  <!-- Sync Schedule Info -->
+  <text x="48" y="242" font-size="12.5" fill="#475569">Auto-sync: Workouts every 60 min  •  Health metrics every 4 hours  •  Manual backfill up to 365 days</text>
+
+  <!-- Action Buttons -->
+  <rect x="48" y="272" width="130" height="38" rx="6" fill="#0f766e" stroke="#dc2626" stroke-width="2"/>
+  <text x="113" y="296" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Sync Now</text>
+  <circle cx="190" cy="276" r="11" fill="#dc2626"/>
+  <text x="190" y="280" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+
+  <rect x="216" y="272" width="130" height="38" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="281" y="296" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">Re-connect</text>
+
+  <rect x="362" y="272" width="130" height="38" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="427" y="296" font-size="13" font-weight="600" fill="#dc2626" text-anchor="middle">Disconnect</text>
+</svg>
